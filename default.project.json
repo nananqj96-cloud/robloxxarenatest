@@ -15,6 +15,13 @@
       }
     },
 
+    "StarterGui": {
+      "AICookingGui": {
+        "$className": "ScreenGui",
+        "$path": "src/StarterGui/AICookingGui"
+      }
+    },
+
     "StarterPlayer": {
       "StarterPlayerScripts": {
         "Client": {
