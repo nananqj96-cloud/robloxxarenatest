@@ -525,9 +525,11 @@ local function startAmbient()
 		{ Scale = 1.06 }
 	):Play()
 
-	-- Ripples.
-	animateRing(ringA, ringAStroke, 0)
-	animateRing(ringB, ringBStroke, 1.2)
+	-- Ripples are large sweeping motion, so they only run when motion is allowed.
+	if not reducedMotion then
+		animateRing(ringA, ringAStroke, 0)
+		animateRing(ringB, ringBStroke, 1.2)
+	end
 
 	-- Slowly spinning gradient inside the orb.
 	TweenService:Create(
